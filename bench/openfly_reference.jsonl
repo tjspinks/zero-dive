@@ -1,0 +1,10 @@
+{"case": "idle", "wanted": false, "A": false, "B": false, "C": false}
+{"case": "one pixel noise", "wanted": false, "A": false, "B": false, "C": false}
+{"case": "panel", "wanted": true, "A": true, "B": true, "C": true}
+{"case": "distant badge", "wanted": true, "A": false, "B": true, "C": true}
+{"case": "near stroke", "wanted": true, "A": false, "B": false, "C": true}
+{"case": "far stroke", "wanted": true, "A": false, "B": true, "C": true}
+{"case": "near subtle", "wanted": true, "A": false, "B": false, "C": true}
+{"case": "far faint", "wanted": true, "A": false, "B": false, "C": false}
+{"case": "local icon", "wanted": true, "A": true, "B": true, "C": true}
+{"case": "irrelevant animation", "wanted": false, "A": true, "B": true, "C": true}
